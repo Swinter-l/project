@@ -33,7 +33,7 @@ int main(int argc, char* argv[])
 	}
 	else
 	{
-		printf("%d不是质数一下数字可以整除它\n", a);
+		printf("%d不是质数以下数字可以整除它\n", a);
 		for (int i = 1;i < count;i++)
 		{
 			printf("%d ", s[i]);
